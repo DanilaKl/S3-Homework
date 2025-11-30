@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+app:
+  s3:
+    endpoint: http://localhost:9000
+    region: eu-central-1
+    bucket: my-service-bucket
+    access-key: minioadmin
+    secret-key: minioadmin
+    prefix: files
+
+logging:
+  level:
+    root: INFO
